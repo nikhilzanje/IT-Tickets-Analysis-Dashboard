@@ -31,7 +31,6 @@ IT support operations experienced steady ticket volume growth, mounting backlogs
 ## 📁 Repository Contents
 * `IT Tickets.xlsx` — Raw data, cleaned dataset, Pivot Tables, and interactive dashboard.
 * `IT_Tickets.pptx` — Executive presentation summarizing findings and recommendations.
-* `IT Tickets.docx` — Detailed project documentation and report.
 * `Dashboard_Preview.png` — Screenshot of the final interactive dashboard.
 
 
